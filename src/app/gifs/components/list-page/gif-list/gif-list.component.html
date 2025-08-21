@@ -1,0 +1,9 @@
+<div class="grid grid-cols- md:grid-cols-3 gap-4">
+
+  @for (item of gifs(); track item) {
+
+    <gif-list-item  [imagenesURL]="item.url" /> 
+
+  }
+      
+</div>
