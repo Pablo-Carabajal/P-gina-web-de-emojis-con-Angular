@@ -1,6 +1,20 @@
-# GifsApp
+# Página Web de Emojis con Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+Proyecto de práctica con la finalidad de probar integración de API externa con Angular.
+
+## Descripción
+
+Aplicación web de GIFs/emojis utilizando Angular y API externa (GIPHY o similar).
+
+## Tecnologías
+
+- Angular 19
+- TypeScript
+- API externa (GIPHY)
+
+## Estado
+
+Proyecto de práctica - En desarrollo.
 
 ## Development server
 
